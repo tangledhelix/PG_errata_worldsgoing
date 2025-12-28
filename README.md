@@ -13,13 +13,15 @@ This is an [errata report][1] for a [Project Gutenberg][2] EBook.
 [3]: https://www.gutenberg.org/ebooks/77242
 
 
-Assigned ID `[errata #xxxxx]`
+Assigned ID `[errata #21001]`
 
 ### Corrections
 
 ```
 The way the world is going, by H. G. Wells
-    MONTH, YEAR  [EBook #77242]
+    November, 2025  [EBook #77242]
 
-
+      Line 6780 (line 9080 in HTML):
+        personally I don’t pay tennis in underclothing
+          "pay" should be "play"
 ```
